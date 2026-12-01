@@ -2,6 +2,13 @@
 
 这是《Mobile Murder Mystery》简体中文汉化补丁的全部源码。玩家补丁包的使用说明在 `patch/使用说明.txt`，与本文件分开。
 
+## 下载
+
+当前版本：机翻测试版（AI 机器翻译，未经人工校对）。
+
+- [下载补丁包 v0.1（机翻测试版）](https://github.com/toastbunnie/MobileMurderMystery-SimplifiedChineseLocalization/releases/download/v0.1/Mobile_Murder_Mystery_zh-CN_Patch.zip)
+- [全部版本](https://github.com/toastbunnie/MobileMurderMystery-SimplifiedChineseLocalization/releases)
+
 ## 游戏与补丁
 
 - 原作：Mobile Murder Mystery（Arlen Szabo），Steam 免费视觉小说，RPG Maker MZ + VisuMZ MessageCore 本地化，原版无中文。
