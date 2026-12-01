@@ -1,0 +1,33 @@
+﻿Mobile Murder Mystery 简体中文字体来源
+
+Fusion Pixel Font 12px Proportional zh_hans
+TakWolf，版本 2026.11.10，使用原版 WOFF2 文件。
+https://github.com/TakWolf/fusion-pixel-font/releases/tag/2026.11.10
+随附 FusionPixel/OFL.txt 和上游发布包中的第三方字体许可证。
+
+Noto Sans SC
+取自 Google Fonts 仓库，字重 400，转换为 WOFF2，保留完整字形。
+https://github.com/google/fonts/tree/main/ofl/notosanssc
+上游字体 Git blob fb0637bafbcd804fe32152370a1225990745b4bc。
+随附 NotoSansSC-OFL.txt。
+
+Noto Serif SC
+取自 Google Fonts 仓库，字重 400，转换为 WOFF2，保留完整字形。
+https://github.com/google/fonts/tree/main/ofl/notoserifsc
+上游字体 Git blob eab063faf229160a52d3760f5555150e4eb9e5bf。
+随附 NotoSerifSC-OFL.txt。
+
+ZCOOL QingKe HuangYou
+取自 Google Fonts 仓库，基于原版 Regular 转换为 WOFF2，保留完整字形。
+https://github.com/google/fonts/tree/main/ofl/zcoolqingkehuangyou
+随附 ZCOOLQingKeHuangYou-OFL.txt。
+
+Smiley Sans
+atelierAnchor，版本 v2.0.1，使用上游发布的 Oblique OTF WOFF2。
+https://github.com/atelier-anchor/smiley-sans/releases/tag/v2.0.1
+随附 SmileySans-OFL.txt。
+
+LXGW WenKai
+LXGW，版本 v1.530，使用上游发布的 Regular TTF。
+https://github.com/lxgw/LxgwWenKai/releases/tag/v1.530
+随附 LXGWWenKai-OFL.txt。
