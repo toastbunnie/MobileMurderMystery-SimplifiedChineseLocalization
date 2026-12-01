@@ -1,35 +1,37 @@
-# Mobile Murder Mystery 汉化维护
+# 维护说明（就地补丁版）
 
-翻译者 toastbunnie/兔司
+当前补丁是就地安装版：`patch/` 文件夹打包即发布包。本文件记录维护流程；玩家向说明在 `patch/使用说明.txt`，仓库总览在根目录 `README.md`。
 
-## 在哪里改译文
+> 旧的外置启动器方案（launch.ps1 / launch_unix.py / build_patch.py 打包外置版等）已于 2026-12-02 废弃并从仓库删除，需要时从提交历史找回。`MMM_ZhCNSaves.js` 只服务于外置版（给中文版单独存设置），就地版不注册它，一并删除了。
 
-- **对白、剧情选项和菜单**。打开游戏目录的 [`data/Languages.tsv`](../../data/Languages.tsv)，用英文原文或 `Key` 搜索，修改最后一列 `Chinese(Simplified)`。保存为 UTF-8，保留 `Key`、其他语言列、制表符和 `<WordWrap>`、`%1`、`\C[3]` 等控制码。
-- **物品、技能、装备和状态**。在 [`working/database_texts_zh-CN_working.tsv`](../working/database_texts_zh-CN_working.tsv) 中找对应条目。`File` 指明游戏 `data` 目录里的 JSON 文件，`JSON Path` 指明要改的字段。例如 `Items.json` 中的 `[2].description` 表示下标为 `2` 的条目的 `description` 字段。
+## 目录
 
-`working` 下的两份翻译稿可以用来查找和校对。在翻译稿里编辑的内容需要同步回对应的游戏文件，打包脚本直接读取游戏目录里的文件。
+- `backup_original/` —— Steam Build 24601719 的 14 个原版文件（data/ 13 个 + js/plugins.js），是安装器校验哈希的基准，也是回滚参考，不要改动。
+- 翻译工作稿在 `working/`：`Languages_zh-CN_working.tsv`（1,955 键）、`database_texts_zh-CN_working.tsv`（973 条，含 File + JSON Path 列）。
 
-## 简体中文字体
+## 译文如何进入补丁
 
-游戏内打开「设置 → 通用 → 文本字体」，用左右方向键浏览原版的 16 个选项。每项保留原有拉丁字体，并自动搭配下表中的中文字体。
+1. 在 `working/` 两份工作稿里润色译文。
+2. 语言表：把工作稿的中文列填回 `data/Languages.tsv` 的 Chinese(Simplified) 列，成品放到 `patch/files/data/Languages.tsv`。
+3. 数据库文本：按工作稿的 File + JSON Path 把译文写回对应 `data/*.json`，成品放到 `patch/files/data/`。
+4. `patch/files/js/plugins.js` 以 `backup_original/js/plugins.js` 为基准改两处：VisuMZ_1_MessageCore 的本地化参数（DefaultLocale 设为 Chinese(Simplified)，Languages 数组加入 Chinese(Simplified)），并在插件列表末尾追加一条 `{"name":"MMM_ZhCNFonts","status":true,"description":"Simplified Chinese font choices","parameters":{}}`。
+5. 改完任何成品文件后，**必须同步更新 `patch/install.js` 里的校验表**（见下节），否则安装器会把新文件判为「对不上」而拒绝安装。
 
-| 原版选项 | 中文字体 |
-| --- | --- |
-| Default | 融合像素字体 12px |
-| Arial、Helvetica、Lato、Verdana、Segoe UI、Tahoma | Noto Sans SC |
-| Georgia、Rockwell、Times | Noto Serif SC |
-| Candara、Calibri、Gill Sans MT、Trebuchet MS | 站酷庆科黄油体 |
-| Impact | 得意黑 |
-| Garamond | 霞鹜文楷 |
+## install.js 的校验表
 
-简体中文保存自己的字体选择。字体文件和许可证位于游戏的 fonts/zh-CN 目录。
+- `FILES`：14 个替换文件，每行 `[相对路径, 原版 SHA-256, 汉化版 SHA-256]`。原版哈希对 `backup_original/` 里的文件算，汉化版哈希对 `patch/files/` 里的成品算。
+- `ADD_FILES`：17 个新增文件（字体插件 + `fonts/zh-CN/` 下 6 个字体与 10 个许可证），每行 `[相对路径, SHA-256]`，哈希对 `patch/files/` 里的文件算。
+- 换字体：把新字体和它的许可证放进 `patch/files/fonts/zh-CN/`（许可证放 `licenses/`），在 `MMM_ZhCNFonts.js` 的配对表里加上对应关系，再更新 `ADD_FILES`。
 
-## 重新打包
+## 游戏更新后适配新版本
 
-1. 保存游戏文件，启动游戏确认修改后的文字显示正常。
-2. 双击 [打包发布版.cmd](打包发布版.cmd)。脚本使用本机 Python 3.9 或以上版本。命令行打包可传入 `--no-pause`，打包后直接退出。
-3. 发布项目根目录的 [Mobile_Murder_Mystery_zh-CN_External.zip](../Mobile_Murder_Mystery_zh-CN_External.zip)。ZIP 根目录含 [README.md](../README.md) 和 Windows、macOS、Linux 的启动脚本。
+1. 从更新后的游戏里取出新的 14 个原版文件，替换 `backup_original/`。
+2. 对照新旧原版差异：语言表新增键补进工作稿翻译；数据库 JSON 结构有变的，按 JSON Path 重新套用译文。
+3. 重新生成 `patch/files/` 成品与 `install.js` 校验表，更新根目录 README 里的适用 Build 号。
+4. 在新版原版游戏上完整走一遍安装/卸载自测再发布。
 
-脚本按 `patch-files.txt` 读取工作文件，只打包中文列、数据库译文增量、自制补丁插件、字体和许可证。玩家启动时，脚本从本机安装生成完整语言表、数据库文件和插件配置。两个入口共用游戏目录里的进度，中文版设置由 `MMM_ZhCNSaves.js` 单独保存。新增汉化字体时，把字体及许可证的相对路径加到清单，每行一个。当前补丁基于 Steam Build 24601719。
+## 发布检查清单
 
-`backup_original` 保存改动前的 14 个原版文件，启动脚本用这些文件的 SHA-256 校验游戏版本。新增替换内容时，在这里按原目录保存它的原版文件。项目根目录的 `archive` 保存旧补丁和导出参考资料。
+- [ ] `patch/files/` 与 `install.js` 校验表一致（哈希全部对得上）
+- [ ] 干净原版上安装、启动、切字体、重复安装、卸载各走一遍
+- [ ] 压缩包里只有 `patch/` 的内容，没有混入工作稿和原版备份
