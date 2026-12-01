@@ -1,0 +1,974 @@
+File	JSON Path	Field	English	Language Key	Spanish	Hungarian	French	Russian	Italian	Tamil	Chinese(Simplified)
+Actors.json	[1].name	name	Narrator								旁白
+Armors.json	[1].name	name	-----Armors								-----防具
+Armors.json	[2].description	description	"[General Equipment] Linen clothing with high
+breathability."								"[通用装备] 透气轻便的
+亚麻衣衫。"
+Armors.json	[2].name	name	Linen Clothing								亚麻布衣
+Armors.json	[3].description	description	[General Equipment] A vest made of tanned hide.								[通用装备] 以鞣制兽皮缝制的背心。
+Armors.json	[3].name	name	Leather Vest								皮背心
+Armors.json	[4].description	description	"[General Equipment] Durable clothing that can
+withstand rough travels."								"[通用装备] 结实耐穿、经得起长途跋涉的
+行装。"
+Armors.json	[4].name	name	Adventurer’s Clothing								冒险者衣装
+Armors.json	[5].description	description	"[General Equipment] A vest made of leather
+hardened with glue."								"[通用装备] 以浸胶硬化皮革裁制的
+背心。"
+Armors.json	[5].name	name	Hard Leather								硬皮背心
+Armors.json	[6].description	description	"[General Equipment] Tanned hide clothing reinforced
+with steel plates."								"[通用装备] 内衬钢板加固的鞣皮
+护衣。"
+Armors.json	[6].name	name	Brigandine								板链甲
+Armors.json	[8].description	description	[Light Equipment] Armor made of tough cloth.								[轻型装备] 以强韧厚布缝制的护甲。
+Armors.json	[8].name	name	Cloth Armor								布甲
+Armors.json	[9].description	description	[Light Equipment] Armor made of layered hide.								[轻型装备] 以多层兽皮叠制的护甲。
+Armors.json	[9].name	name	Leather Armor								皮甲
+Armors.json	[10].description	description	[Light Equipment] A breastplate made of bronze.								[轻型装备] 青铜锻造的胸甲。
+Armors.json	[10].name	name	Bronze Breastplate								青铜胸甲
+Armors.json	[11].description	description	[Light Equipment] A breastplate made of iron steel.								[轻型装备] 钢铁锻造的胸甲。
+Armors.json	[11].name	name	Iron Breastplate								铁胸甲
+Armors.json	[12].description	description	[Light Equipment] A breastplate made of mithril.								[轻型装备] 秘银锻造的胸甲。
+Armors.json	[12].name	name	Mithril Breastplate								秘银胸甲
+Armors.json	[13].description	description	[Light Equipment] A breastplate made of dragon scales.								[轻型装备] 龙鳞嵌制的胸甲。
+Armors.json	[13].name	name	Dragon Breastplate								龙鳞胸甲
+Armors.json	[15].description	description	[Heavy Equipment] Armor made of bronze.								[重型装备] 青铜锻造的重铠。
+Armors.json	[15].name	name	Bronze Armor								青铜铠甲
+Armors.json	[16].description	description	[Heavy Equipment] Armor made of iron steel.								[重型装备] 钢铁锻造的重铠。
+Armors.json	[16].name	name	Iron Armor								铁铠甲
+Armors.json	[17].description	description	[Heavy Equipment] Armor made of mithril.								[重型装备] 秘银锻造的重铠。
+Armors.json	[17].name	name	Mithril Armor								秘银铠甲
+Armors.json	[18].description	description	[Heavy Equipment] Armor made of dragon scales.								[重型装备] 龙鳞锻造的重铠。
+Armors.json	[18].name	name	Dragon Armor								龙鳞铠甲
+Armors.json	[20].description	description	[Magic Equipment] A basic, widely prevalent robe.								[魔法装备] 随处可见的基础款布袍。
+Armors.json	[20].name	name	Cotton Robe								棉布长袍
+Armors.json	[21].description	description	[Magic Equipment] A high-quality cloak made of silk.								[魔法装备] 上等丝绸裁制的斗篷。
+Armors.json	[21].name	name	Silk Cloak								丝绸斗篷
+Armors.json	[22].description	description	[Magic Equipment] A robe inscribed with runic letters.								[魔法装备] 绣有卢恩符文的长袍。
+Armors.json	[22].name	name	Tactician’s Robe								军师长袍
+Armors.json	[23].description	description	"[Magic Equipment] A robe interwoven with magical
+powers."								"[魔法装备] 经纬间织入魔力的
+长袍。"
+Armors.json	[23].name	name	Sage’s Robe								贤者长袍
+Armors.json	[24].description	description	"[Magic Equipment] A cloak that houses the power of
+spirits."								"[魔法装备] 寄宿着精灵之力的
+斗篷。"
+Armors.json	[24].name	name	Elemental Cloak								元素斗篷
+Armors.json	[26].name	name	-----Shields								-----盾牌
+Armors.json	[27].description	description	[Small Shield] A small shield for deflecting attacks.								[小型盾] 用于格挡攻击的小圆盾。
+Armors.json	[27].name	name	Buckler								小圆盾
+Armors.json	[28].description	description	"[Small Shield] A round, wooden shield reinforced
+with an iron frame."								"[小型盾] 外包铁箍加固的圆形
+木盾。"
+Armors.json	[28].name	name	Round Buckler								铁边圆盾
+Armors.json	[29].description	description	"[Small Shield] A round shield with attack spikes
+attached."								"[小型盾] 盾面装有尖刺的
+圆盾。"
+Armors.json	[29].name	name	Spiked Buckler								尖刺小圆盾
+Armors.json	[30].description	description	[Small Shield] A small shield made of mithril.								[小型盾] 秘银锻造的小盾。
+Armors.json	[30].name	name	Mithril Buckler								秘银小圆盾
+Armors.json	[31].description	description	[Small Shield] A small shield made of dragon scales.								[小型盾] 龙鳞制成的轻便小盾。
+Armors.json	[31].name	name	Dragon Buckler								龙鳞小圆盾
+Armors.json	[33].description	description	[Large Shield] A large, average wooden shield.								[大型盾] 寻常的木制大盾。
+Armors.json	[33].name	name	Wooden Shield								木盾
+Armors.json	[34].description	description	[Large Shield] A large shield made of bronze plates.								[大型盾] 青铜板拼合的大盾。
+Armors.json	[34].name	name	Bronze Shield								青铜盾
+Armors.json	[35].description	description	[Large Shield] A large shield made of iron steel.								[大型盾] 钢铁锻造的大盾。
+Armors.json	[35].name	name	Iron Shield								铁盾
+Armors.json	[36].description	description	[Large Shield] A large shield made of mithril.								[大型盾] 秘银锻造的大盾。
+Armors.json	[36].name	name	Mithril Shield								秘银盾
+Armors.json	[37].description	description	[Large Shield] A large shield made of dragon scales.								[大型盾] 龙鳞拼制的大盾。
+Armors.json	[37].name	name	Dragon Shield								龙鳞盾
+Armors.json	[39].description	description	"[Magic Equipment] A bangle enchanted with protective
+magic."								"[魔法装备] 附有防护魔法的
+手镯。"
+Armors.json	[39].name	name	Wooden Bangle								木手镯
+Armors.json	[40].description	description	"[Magic Equipment] A bangle enchanted with protective
+magic."								"[魔法装备] 附有防护魔法的
+手镯。"
+Armors.json	[40].name	name	Bronze Bangle								青铜手镯
+Armors.json	[41].description	description	"[Magic Equipment] A bangle enchanted with protective
+magic."								"[魔法装备] 附有防护魔法的
+手镯。"
+Armors.json	[41].name	name	Iron Bangle								铁手镯
+Armors.json	[42].description	description	"[Magic Equipment] A bangle enchanted with protective
+magic."								"[魔法装备] 附有防护魔法的
+手镯。"
+Armors.json	[42].name	name	Mithril Bangle								秘银手镯
+Armors.json	[43].description	description	"[Magic Equipment] A bangle enchanted with protective
+magic."								"[魔法装备] 附有防护魔法的
+手镯。"
+Armors.json	[43].name	name	Dragon Bangle								龙鳞手镯
+Armors.json	[45].name	name	-----Helmets								-----头盔
+Armors.json	[46].description	description	"[General Equipment] A cloth headband for protecting
+the forehead."								"[通用装备] 护住前额的布制
+头带。"
+Armors.json	[46].name	name	Bandana								头巾
+Armors.json	[47].description	description	"[General Equipment] A leather headband for protecting
+the forehead."								"[通用装备] 护住前额的皮制
+头带。"
+Armors.json	[47].name	name	Leather Bandana								皮头巾
+Armors.json	[48].description	description	[General Equipment] A hat made of leather.								[通用装备] 皮革缝制的帽子。
+Armors.json	[48].name	name	Leather Hat								皮帽
+Armors.json	[49].description	description	"[General Equipment] A thick cloth layered and wrapped
+around the head for protection."								"[通用装备] 将厚布层层缠在头上
+以作防护。"
+Armors.json	[49].name	name	Turban								包头巾
+Armors.json	[50].description	description	"[General Equipment] A fancy hat with bird feathers
+attached."								"[通用装备] 插有禽羽的考究
+礼帽。"
+Armors.json	[50].name	name	Feathered Hat								羽饰帽
+Armors.json	[52].description	description	[Light Equipment] A hat made of tanned hide.								[轻型装备] 鞣制兽皮制成的帽子。
+Armors.json	[52].name	name	Leather Cap								皮护帽
+Armors.json	[53].description	description	[Light Equipment] A light helmet made of wood.								[轻型装备] 木制的轻便头盔。
+Armors.json	[53].name	name	Wooden Cap								木护帽
+Armors.json	[54].description	description	"[Light Equipment] A light helmet reinforced with
+bronze plates."								"[轻型装备] 以青铜板加固的轻便
+头盔。"
+Armors.json	[54].name	name	Bronze Cap								青铜护帽
+Armors.json	[55].description	description	"[Light Equipment] A light helmet reinforced with
+iron plates."								"[轻型装备] 以铁板加固的轻便
+头盔。"
+Armors.json	[55].name	name	Iron Cap								铁护帽
+Armors.json	[56].description	description	"[Light Equipment] A light helmet reinforced with
+mithril."								"[轻型装备] 以秘银加固的轻便
+头盔。"
+Armors.json	[56].name	name	Mithril Cap								秘银护帽
+Armors.json	[57].description	description	"[Light Equipment] A light helmet reinforced with
+dragon scales."								"[轻型装备] 以龙鳞加固的轻便
+头盔。"
+Armors.json	[57].name	name	Dragon Cap								龙鳞护帽
+Armors.json	[59].description	description	[Heavy Equipment] A hood made with fine, woven chains.								[重型装备] 细密铁环编织的锁甲头罩。
+Armors.json	[59].name	name	Chainmail Coif								锁甲头罩
+Armors.json	[60].description	description	"[Heavy Equipment] A helmet made with thick bronze
+plates."								"[重型装备] 厚青铜板打造的
+头盔。"
+Armors.json	[60].name	name	Bronze Helm								青铜头盔
+Armors.json	[61].description	description	"[Heavy Equipment] A helmet made with thick iron
+plates."								"[重型装备] 厚铁板打造的
+头盔。"
+Armors.json	[61].name	name	Iron Helm								铁头盔
+Armors.json	[62].description	description	[Heavy Equipment] A helmet made of mithril.								[重型装备] 秘银制成的头盔。
+Armors.json	[62].name	name	Mithril Helm								秘银头盔
+Armors.json	[63].description	description	[Heavy Equipment] A helmet made with dragon scales.								[重型装备] 用龙鳞制成的头盔。
+Armors.json	[63].name	name	Dragon Helm								龙鳞头盔
+Armors.json	[65].description	description	"[Magic Equipment] A triangular, tanned hide hat with
+a wide brim."								"[魔法装备] 鞣制兽皮制成的三角形
+宽檐帽。"
+Armors.json	[65].name	name	Pointed Hat								尖顶帽
+Armors.json	[66].description	description	"[Magic Equipment] A simple crown enchanted with
+protective magic."								"[魔法装备] 附有防护魔法的简朴
+头环。"
+Armors.json	[66].name	name	Circlet								头环
+Armors.json	[67].description	description	"[Magic Equipment] A silver crown enchanted with
+protective magic."								"[魔法装备] 附有防护魔法的银制
+头环。"
+Armors.json	[67].name	name	Silver Circlet								银头环
+Armors.json	[68].description	description	"[Magic Equipment] A pure gold crown enchanted with
+protective magic."								"[魔法装备] 附有防护魔法的纯金
+头环。"
+Armors.json	[68].name	name	Gold Circlet								金头环
+Armors.json	[69].description	description	"[Magic Equipment] A mithril crown enchanted with
+protective magic."								"[魔法装备] 附有防护魔法的秘银
+头环。"
+Armors.json	[69].name	name	Mithril Circlet								秘银头环
+Armors.json	[70].description	description	"[Magic Equipment] A sage’s crown enchanted with
+protective magic."								"[魔法装备] 附有防护魔法的贤者
+头环。"
+Armors.json	[70].name	name	Master Circlet								大师头环
+Armors.json	[72].name	name	-----Accessories								-----饰品
+Armors.json	[73].description	description	[Accessory] A charm that increases Defense.								[饰品] 提升防御的护符。
+Armors.json	[73].name	name	Guard Stone								守护石
+Armors.json	[74].description	description	[Accessory] A ring that increases Defense.								[饰品] 提升防御的戒指。
+Armors.json	[74].name	name	Guard Ring								守护戒指
+Armors.json	[75].description	description	[Accessory] A charm that increases Attack.								[饰品] 提升攻击的护符。
+Armors.json	[75].name	name	Power Stone								力量石
+Armors.json	[76].description	description	[Accessory] A ring that increases Attack.								[饰品] 提升攻击的戒指。
+Armors.json	[76].name	name	Power Ring								力量戒指
+Armors.json	[77].description	description	[Accessory] A charm that increases Agility.								[饰品] 提升敏捷的护符。
+Armors.json	[77].name	name	Speed Stone								速度石
+Armors.json	[78].description	description	[Accessory] A ring that increases Agility.								[饰品] 提升敏捷的戒指。
+Armors.json	[78].name	name	Speed Ring								速度戒指
+Armors.json	[79].description	description	[Accessory] A charm that increases Luck.								[饰品] 提升幸运的护符。
+Armors.json	[79].name	name	Lucky Stone								幸运石
+Armors.json	[80].description	description	[Accessory] A ring that increases Luck.								[饰品] 提升幸运的戒指。
+Armors.json	[80].name	name	Lucky Ring								幸运戒指
+Armors.json	[81].description	description	[Accessory] A charm that increases M.Attack.								[饰品] 提升魔法攻击的护符。
+Armors.json	[81].name	name	Magical Stone								魔力石
+Armors.json	[82].description	description	[Accessory] A ring that increases M.Attack.								[饰品] 提升魔法攻击的戒指。
+Armors.json	[82].name	name	Magical Ring								魔力戒指
+Armors.json	[83].description	description	"[Accessory] A charm that increases the Hit Rate of
+attacks."								"[饰品] 提升攻击命中率的
+护符。"
+Armors.json	[83].name	name	Shooter Stone								射手石
+Armors.json	[84].description	description	"[Accessory] A ring that increases the Hit Rate of
+attacks."								"[饰品] 提升攻击命中率的
+戒指。"
+Armors.json	[84].name	name	Shooter Ring								射手戒指
+Armors.json	[85].description	description	[Accessory] A charm that reduces MP Cost by 20%.								[饰品] 使MP消耗降低20%的护符。
+Armors.json	[85].name	name	Master Stone								大师石
+Armors.json	[86].description	description	[Accessory] A ring that reduces MP Cost by 50%.								[饰品] 使MP消耗降低50%的戒指。
+Armors.json	[86].name	name	Master Ring								大师戒指
+Armors.json	[88].description	description	"[Accessory] A ring that helps prevent Poison and
+Paralysis states."								"[饰品] 可提高中毒与麻痹抗性的
+戒指。"
+Armors.json	[88].name	name	Poison Guard								抗毒戒指
+Armors.json	[89].description	description	"[Accessory] A ring that entirely prevents Poison
+and Paralysis states."								"[饰品] 完全免疫中毒与麻痹状态的
+戒指。"
+Armors.json	[89].name	name	Super Poison Guard								强效抗毒戒指
+Armors.json	[91].description	description	"[Accessory] A ring that helps prevent Sleep,
+Silence, Confusion, Charm, and Rage states."								"[饰品] 可提高睡眠、
+沉默、混乱、魅惑与狂怒抗性的戒指。"
+Armors.json	[91].name	name	Mental Guard								精神防护戒指
+Armors.json	[92].description	description	"[Accessory] A ring that entirely prevents Sleep,
+Silence, Confusion, Charm, and Rage states."								"[饰品] 完全免疫睡眠、
+沉默、混乱、魅惑与狂怒状态的戒指。"
+Armors.json	[92].name	name	Super Mental Guard								强效精神防护戒指
+Armors.json	[94].description	description	"[Accessory] Raises the chance of performing a
+preemptive attack."								"[饰品] 提高发动先制攻击的
+概率。"
+Armors.json	[94].name	name	Enemy Radar								敌情雷达
+Armors.json	[95].description	description	[Accessory] Prevents surprise attacks.								[饰品] 防止遭到偷袭。
+Armors.json	[95].name	name	Warning Bell								警示铃
+Armors.json	[96].description	description	"[Accessory] Allows you to carryover TP over into the
+next battle."								"[饰品] 可将当前TP保留至下一场
+战斗。"
+Armors.json	[96].name	name	Stocker								储存器
+Armors.json	[97].description	description	[Accessory] Increases TP Charge Rate.								[饰品] 提升TP积攒速率。
+Armors.json	[97].name	name	Ring of Guts								毅力戒指
+Armors.json	[98].description	description	[Accessory] Decreases MP Cost Rate.								[饰品] 降低MP消耗率。
+Armors.json	[98].name	name	MP Keeper								魔力守护者
+Armors.json	[99].description	description	"[Accessory] Damage inflicted by Fire, Water, Wind,
+and Earth attacks is halved."								"[饰品] 火、水、风、
+土属性攻击造成的伤害减半。"
+Armors.json	[99].name	name	Elemental Guard								元素守护
+Armors.json	[100].description	description	[Accessory] Sharpens eyesight and increases hit rate.								[饰品] 明目凝神，提升命中率。
+Armors.json	[100].name	name	Spectacles								眼镜
+Classes.json	[1].name	name	Swordsman								剑士
+Classes.json	[2].name	name	Sorcerer								术士
+Classes.json	[3].name	name	Priest								牧师
+Classes.json	[4].name	name	Knight								骑士
+Classes.json	[5].name	name	Martial Artist								武术家
+Classes.json	[6].name	name	Magic Swordsman								魔法剑士
+Classes.json	[7].name	name	Hunter								猎人
+Classes.json	[8].name	name	Bandit								盗贼
+Enemies.json	[1].name	name	Goblin								哥布林
+Enemies.json	[2].name	name	Gnome								侏儒
+Enemies.json	[3].name	name	Crow								乌鸦
+Enemies.json	[4].name	name	Treant								树人
+Enemies.json	[5].name	name	Hi_monster								Hi_monster
+Items.json	[1].description	description	"Below are spaces for when you would like to display
+items above the recovery items."								"以下空位供在恢复道具上方
+排列其他道具时使用。"
+Items.json	[1].name	name	-----Reserved								-----预留
+Items.json	[6].name	name	-----Recovery Items								-----恢复道具
+Items.json	[7].description	description	Restores HP by 500 points.								恢复500点HP。
+Items.json	[7].name	name	Potion								药水
+Items.json	[8].description	description	Restores HP by 1500 points.								恢复1500点HP。
+Items.json	[8].name	name	Super Potion								高级药水
+Items.json	[9].description	description	Completely restores HP.								完全恢复HP。
+Items.json	[9].name	name	Full Potion								全效药水
+Items.json	[10].description	description	Restores MP by 300 points.								恢复300点MP。
+Items.json	[10].name	name	Magic Water								魔力之水
+Items.json	[11].description	description	Raises the subject from the dead. (Restores HP by half.)								使无法战斗的目标复苏（恢复一半HP）。
+Items.json	[11].name	name	Stimulant								兴奋剂
+Items.json	[12].description	description	"Removes all status ailments.
+Cannot revive a someone from being dead."								"解除一切异常状态。
+无法使无法战斗者复苏。"
+Items.json	[12].name	name	Dispel Herb								驱散药草
+Items.json	[13].description	description	Cures Poison or Paralysis states.								治愈中毒或麻痹状态。
+Items.json	[13].name	name	Antidote								解毒剂
+Items.json	[14].description	description	Restores HP and MP by half.								恢复一半的HP与MP。
+Items.json	[14].name	name	Miracle Drop								奇迹之滴
+Items.json	[15].description	description	Completely restores HP and MP.								完全恢复HP与MP。
+Items.json	[15].name	name	Elixir								万灵药
+Items.json	[17].name	name	-----Specialty Items								-----特殊道具
+Items.json	[18].description	description	"Halves the number of enemies you will encounter
+for a while."								"在一段时间内，使遇敌频率
+减半。"
+Items.json	[18].name	name	Encounter Decreaser								避敌符
+Items.json	[19].description	description	"Increases items and money gained from battle for
+a while."								"在一段时间内，提高战斗获得的道具
+与金钱。"
+Items.json	[19].name	name	Drop Increaser								掉落符
+Items.json	[22].name	name	-----Enhancement Items								-----强化道具
+Items.json	[23].description	description	Increases max HP by 50 points.								HP上限提升50点。
+Items.json	[23].name	name	HP Increase								HP提升
+Items.json	[24].description	description	Increases max MP by 10 points.								MP上限提升10点。
+Items.json	[24].name	name	MP Increase								MP提升
+Items.json	[25].description	description	Increases Attack by 3 points.								攻击力提升3点。
+Items.json	[25].name	name	Attack Increase								攻击力提升
+Items.json	[26].description	description	Increases Defense by 3 points.								防御力提升3点。
+Items.json	[26].name	name	Defense Increase								防御力提升
+Items.json	[27].description	description	Increases M.Attack by 3 points.								魔法攻击力提升3点。
+Items.json	[27].name	name	Magic Increase								魔法攻击力提升
+Items.json	[28].description	description	Increases M.Defense by 3 points.								魔法防御力提升3点。
+Items.json	[28].name	name	Resistance Increase								魔法防御力提升
+Items.json	[29].description	description	Increases Agility by 3 points.								敏捷提升3点。
+Items.json	[29].name	name	Agility Increase								敏捷提升
+Items.json	[30].description	description	Increases Luck by 3 points.								幸运提升3点。
+Items.json	[30].name	name	Luck Increase								幸运提升
+MapInfos.json	[1].name	name	Start	TitleStart	Iniciar	Start	Commencer			Почати	开始
+MapInfos.json	[2].name	name	2MoreWeeks								再留两周
+MapInfos.json	[3].name	name	letGo								当即放人
+MapInfos.json	[4].name	name	itsOk								没关系
+MapInfos.json	[5].name	name	hangUp								挂断电话
+MapInfos.json	[6].name	name	usualTea								常喝的那款茶
+MapInfos.json	[7].name	name	somethingElse								买点别的
+MapInfos.json	[8].name	name	eatFruitcake								吃掉水果蛋糕
+MapInfos.json	[10].name	name	rest								歇一会儿
+MapInfos.json	[11].name	name	callAglaya								打给阿格拉娅
+MapInfos.json	[12].name	name	meetUp								城外碰头
+MapInfos.json	[13].name	name	goodbye								道别
+MapInfos.json	[14].name	name	keepWorking								继续工作
+MapInfos.json	[15].name	name	keepAdvertising								继续张贴广告
+MapInfos.json	[16].name	name	open								拆开信封
+MapInfos.json	[17].name	name	throwOut								扔掉
+MapInfos.json	[18].name	name	keepWalking								继续往前走
+MapInfos.json	[19].name	name	sleepOnBench								睡在长椅上
+MapInfos.json	[20].name	name	goToRoof								上天台
+MapInfos.json	[21].name	name	walkWalk								继续夜行
+MapInfos.json	[22].name	name	finishChores								把活儿干完
+Skills.json	[1].message1	message1	%1 attacks!								%1发动了攻击！
+Skills.json	[1].name	name	Attack								攻击
+Skills.json	[2].message1	message1	%1 guards.								%1正在防御。
+Skills.json	[2].name	name	Guard								防御
+Skills.json	[3].description	description	"Below are spaces for when you would like to display
+things above skills when you open the menu."								"以下空位供打开菜单时
+在技能上方显示其他内容。"
+Skills.json	[3].name	name	-----Reserved								-----预留
+Skills.json	[11].name	name	-----Enemy								-----敌人
+Skills.json	[12].description	description	Performs a series of attacks on an enemy.								对一名敌人发动连续攻击。
+Skills.json	[12].message1	message1	%1 attacks!								%1发动了攻击！
+Skills.json	[12].name	name	Dual Attack								二连击
+Skills.json	[13].description	description	Performs a double attack on a random enemy.								对随机敌人发动两次攻击。
+Skills.json	[13].message1	message1	%1 attacks!								%1发动了攻击！
+Skills.json	[13].name	name	Double Attack								双重攻击
+Skills.json	[14].description	description	Performs a triple attack on a random enemy.								对随机敌人发动三次攻击。
+Skills.json	[14].message1	message1	%1 attacks!								%1发动了攻击！
+Skills.json	[14].name	name	Triple Attack								三连击
+Skills.json	[15].description	description	The user flees from battle.								脱离当前战斗。
+Skills.json	[15].message1	message1	%1 flees.								%1逃走了。
+Skills.json	[15].name	name	Escape								逃跑
+Skills.json	[16].description	description	Waits to see what happens.								静观其变。
+Skills.json	[16].message1	message1	%1 is waiting to see what happens.								%1正在静观其变。
+Skills.json	[16].name	name	Wait and See								静观其变
+Skills.json	[17].description	description	Absorbs HP from an enemy.								吸收一名敌人的HP。
+Skills.json	[17].message1	message1	%1 sucks blood!								%1正在吸血！
+Skills.json	[17].name	name	Blood Suck								吸血
+Skills.json	[18].description	description	Restores the user’s HP.								恢复自身的HP。
+Skills.json	[18].message1	message1	%1 meditates!								%1开始冥想！
+Skills.json	[18].name	name	Meditate								冥想
+Skills.json	[19].description	description	Stabs an enemy with paralyzing needles.								以麻醉针刺向一名敌人。
+Skills.json	[19].message1	message1	%1 does %2!								%1使出了%2！
+Skills.json	[19].name	name	Tranquilizer								麻醉针
+Skills.json	[20].description	description	Inflicts damage and causes an enemy to lose balance.								造成伤害，并使一名敌人失去平衡。
+Skills.json	[20].message1	message1	%1 does bodyslam!								%1使出了舍身冲撞！
+Skills.json	[20].name	name	Bodyslam								舍身冲撞
+Skills.json	[21].description	description	Inflicts Thunder-type damage and Paralysis state.								造成雷属性伤害，并使敌人陷入麻痹状态。
+Skills.json	[21].message1	message1	%1 does %2!								%1使出了%2！
+Skills.json	[21].name	name	Shock								电击
+Skills.json	[22].description	description	Covers an enemy in slime and lowers their Agility.								用黏液裹住一名敌人，降低其敏捷。
+Skills.json	[22].message1	message1	%1 shoots out slime!								%1喷出了黏液！
+Skills.json	[22].name	name	Slime								黏液
+Skills.json	[23].description	description	Sprays an enemy with venom and inflicts Poison state.								向一名敌人喷洒毒液，使其陷入中毒状态。
+Skills.json	[23].message1	message1	%1 uses %2!								%1使用了%2！
+Skills.json	[23].name	name	Venom								毒液
+Skills.json	[24].description	description	"Rouses the user’s fighting spirit and fortifies
+their abilities."								"振奋自身斗志，
+强化各项能力。"
+Skills.json	[24].message1	message1	%1 rouses their fighting spirit!								%1燃起了斗志！
+Skills.json	[24].name	name	Shout								呐喊
+Skills.json	[25].description	description	Absorbs MP from an enemy.								吸收一名敌人的MP。
+Skills.json	[25].message1	message1	%1 dances bizarrely!								%1跳起了怪异的舞蹈！
+Skills.json	[25].name	name	Bizarre Dance								怪异之舞
+Skills.json	[26].description	description	Glares at an enemy and paralyzes them.								瞪视一名敌人，使其麻痹。
+Skills.json	[26].message1	message1	%1 does %2!								%1使出了%2！
+Skills.json	[26].name	name	Petrify								石化
+Skills.json	[27].description	description	Blinds an enemy.								使一名敌人失明。
+Skills.json	[27].message1	message1	%1 does %2!								%1使出了%2！
+Skills.json	[27].name	name	Eye Poke								戳眼
+Skills.json	[28].description	description	Blinds all enemies.								使全体敌人失明。
+Skills.json	[28].message1	message1	%1 does %2!								%1使出了%2！
+Skills.json	[28].name	name	Sandstorm								沙尘暴
+Skills.json	[29].description	description	Blinds all enemies.								使全体敌人失明。
+Skills.json	[29].message1	message1	%1 does %2!								%1使出了%2！
+Skills.json	[29].name	name	Flash								闪光
+Skills.json	[30].description	description	Poisons all enemies.								使全体敌人中毒。
+Skills.json	[30].message1	message1	%1 does %2!								%1使出了%2！
+Skills.json	[30].name	name	Toxic Fog								毒雾
+Skills.json	[31].description	description	Puts all enemies to sleep.								使全体敌人陷入睡眠。
+Skills.json	[31].message1	message1	%1 sings a Lullaby!								%1唱起了摇篮曲！
+Skills.json	[31].name	name	Lullaby								摇篮曲
+Skills.json	[32].description	description	Charms all enemies.								魅惑全体敌人。
+Skills.json	[32].message1	message1	%1 sings an Alluring Melody!								%1唱起了魅惑的旋律！
+Skills.json	[32].name	name	Alluring Melody								魅惑旋律
+Skills.json	[33].description	description	Seals all enemies’ magic.								封印全体敌人的魔法。
+Skills.json	[33].message1	message1	%1 sings a Song of Silence!								%1唱起了沉默之歌！
+Skills.json	[33].name	name	Song of Silence								沉默之歌
+Skills.json	[34].description	description	Confuses all enemies.								使全体敌人陷入混乱。
+Skills.json	[34].message1	message1	%1 does %2!								%1使出了%2！
+Skills.json	[34].name	name	Sonic Wave								音波
+Skills.json	[35].description	description	Inflicts Earth-type damage on all enemies.								对全体敌人造成地属性伤害。
+Skills.json	[35].message1	message1	%1 does %2!								%1使出了%2！
+Skills.json	[35].name	name	Stone Throw								投石
+Skills.json	[36].description	description	Inflicts Wind-type damage on all enemies.								对全体敌人造成风属性伤害。
+Skills.json	[36].message1	message1	%1 does %2!								%1使出了%2！
+Skills.json	[36].name	name	Dust Devil								尘卷风
+Skills.json	[37].description	description	Inflicts Fire-type damage on all enemies.								对全体敌人造成火属性伤害。
+Skills.json	[37].message1	message1	%1 does %2!								%1使出了%2！
+Skills.json	[37].name	name	Fire Breath								火焰吐息
+Skills.json	[38].description	description	Inflicts Ice-type damage on all enemies.								对全体敌人造成冰属性伤害。
+Skills.json	[38].message1	message1	%1 does %2!								%1使出了%2！
+Skills.json	[38].name	name	Ice Breath								寒冰吐息
+Skills.json	[39].description	description	Inflicts Earth-type damage on all enemies.								对全体敌人造成地属性伤害。
+Skills.json	[39].message1	message1	%1 causes an Earthquake!								%1引发了地震！
+Skills.json	[39].name	name	Earthquake								地震
+Skills.json	[40].description	description	Inflicts Water-type damage on all enemies.								对全体敌人造成水属性伤害。
+Skills.json	[40].message1	message1	%1 causes a Tsunami!								%1引发了海啸！
+Skills.json	[40].name	name	Tsunami								海啸
+Skills.json	[41].description	description	Inflicts damage on an enemy.								对一名敌人造成伤害。
+Skills.json	[41].message1	message1	%1 attacks!								%1发动了攻击！
+Skills.json	[41].name	name	Scratch								抓挠
+Skills.json	[51].name	name	-----Basic Magic								-----基础魔法
+Skills.json	[52].description	description	Restores an ally’s HP.								恢复一名同伴的HP。
+Skills.json	[52].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[52].name	name	Heal I								治愈 I
+Skills.json	[53].description	description	Restores an ally’s HP.								恢复一名同伴的HP。
+Skills.json	[53].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[53].name	name	Heal II								治愈 II
+Skills.json	[54].description	description	Restores an ally’s HP.								恢复一名同伴的HP。
+Skills.json	[54].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[54].name	name	Heal III								治愈 III
+Skills.json	[56].description	description	Restores all allies’ HP.								恢复全体同伴的HP。
+Skills.json	[56].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[56].name	name	Recover I								回复 I
+Skills.json	[57].description	description	Restores all allies’ HP.								恢复全体同伴的HP。
+Skills.json	[57].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[57].name	name	Recover II								回复 II
+Skills.json	[58].description	description	Restores all allies’ HP.								恢复全体同伴的HP。
+Skills.json	[58].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[58].name	name	Recover III								回复 III
+Skills.json	[60].description	description	Cures an ally’s Poison, Paralysis, or Sleep state.								解除一名同伴的中毒、麻痹或睡眠状态。
+Skills.json	[60].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[60].name	name	Cure I								治疗 I
+Skills.json	[61].description	description	Cures an ally’s status ailments other than Dead.								解除一名同伴除无法战斗外的所有异常状态。
+Skills.json	[61].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[61].name	name	Cure II								治疗 II
+Skills.json	[62].description	description	Cures all allies’ status ailments other than Dead.								解除全体同伴除无法战斗外的所有异常状态。
+Skills.json	[62].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[62].name	name	Cure III								治疗 III
+Skills.json	[64].description	description	Raises an ally from the dead.								使一名无法战斗的同伴复苏。
+Skills.json	[64].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[64].name	name	Raise I								复活 I
+Skills.json	[65].description	description	"Raises an ally from the dead and greatly restores
+their HP."								"使一名无法战斗的同伴复苏，并大幅恢复
+其HP。"
+Skills.json	[65].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[65].name	name	Raise II								复活 II
+Skills.json	[71].description	description	Poisons all enemies.								使全体敌人中毒。
+Skills.json	[71].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[71].name	name	Poison								毒咒
+Skills.json	[72].description	description	Blinds all enemies.								使全体敌人失明。
+Skills.json	[72].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[72].name	name	Blind								致盲
+Skills.json	[73].description	description	Confuses all enemies.								使全体敌人陷入混乱。
+Skills.json	[73].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[73].name	name	Confuse								混乱
+Skills.json	[74].description	description	Seals all enemies’ magic.								封印全体敌人的魔法。
+Skills.json	[74].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[74].name	name	Silence								沉默
+Skills.json	[75].description	description	Puts all enemies to sleep.								使全体敌人陷入睡眠。
+Skills.json	[75].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[75].name	name	Sleep								睡眠
+Skills.json	[76].description	description	Paralyzes all enemies.								使全体敌人陷入麻痹。
+Skills.json	[76].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[76].name	name	Paralyze								麻痹
+Skills.json	[81].description	description	"Increases an ally’s Attack.
+Usable up to 2 times in a row."								"提升一名同伴的攻击力。
+最多最多可连续使用2次。"
+Skills.json	[81].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[81].name	name	Weapon Bless								武器祝福
+Skills.json	[82].description	description	"Decreases all enemies’ Attack.
+Usable up to 2 times in a row."								"降低全体敌人的攻击力。
+最多最多可连续使用2次。"
+Skills.json	[82].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[82].name	name	Weapon Curse								武器诅咒
+Skills.json	[83].description	description	"Increases an ally’s Defense.
+Usable up to 2 times in a row."								"提升一名同伴的防御力。
+最多最多可连续使用2次。"
+Skills.json	[83].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[83].name	name	Armor Bless								防具祝福
+Skills.json	[84].description	description	"Decreases all enemies’ Defense.
+Usable up to 2 times in a row."								"降低全体敌人的防御力。
+最多最多可连续使用2次。"
+Skills.json	[84].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[84].name	name	Armor Curse								防具诅咒
+Skills.json	[85].description	description	"Increases an ally’s M.Attack.
+Usable up to 2 times in a row."								"提升一名同伴的魔法攻击力。
+最多最多可连续使用2次。"
+Skills.json	[85].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[85].name	name	Spirit Bless								精神祝福
+Skills.json	[86].description	description	"Decreases all enemies’ M.Attack.
+Usable up to 2 times in a row."								"降低全体敌人的魔法攻击力。
+最多最多可连续使用2次。"
+Skills.json	[86].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[86].name	name	Spirit Curse								精神诅咒
+Skills.json	[87].description	description	"Increases an ally’s M.Defense.
+Usable up to 2 times in a row."								"提升一名同伴的魔法防御力。
+最多最多可连续使用2次。"
+Skills.json	[87].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[87].name	name	Divine Bless								神圣祝福
+Skills.json	[88].description	description	"Decreases all enemies’ M.Defense.
+Usable up to 2 times in a row."								"降低全体敌人的魔法防御力。
+最多最多可连续使用2次。"
+Skills.json	[88].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[88].name	name	Divine Curse								神圣诅咒
+Skills.json	[89].description	description	"Increases an ally’s Agility.
+Usable up to 2 times in a row."								"提升一名同伴的敏捷。
+最多最多可连续使用2次。"
+Skills.json	[89].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[89].name	name	Quicken Movement								疾行
+Skills.json	[90].description	description	"Decreases all enemies’ Agility.
+Usable up to 2 times in a row."								"降低全体敌人的敏捷。
+最多可连续使用2次。"
+Skills.json	[90].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[90].name	name	Slow Movement								缓行
+Skills.json	[91].description	description	Absorbs HP from an enemy.								吸取一名敌人的HP。
+Skills.json	[91].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[91].name	name	Life Drain								生命吸取
+Skills.json	[92].description	description	Absorbs MP from an enemy.								吸取一名敌人的MP。
+Skills.json	[92].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[92].name	name	Mana Drain								魔力吸取
+Skills.json	[99].description	description	Inflicts Fire-type damage on an enemy.								对一名敌人造成火属性伤害。
+Skills.json	[99].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[99].name	name	Fire I								火焰 I
+Skills.json	[100].description	description	Inflicts Fire-type damage on an enemy.								对一名敌人造成火属性伤害。
+Skills.json	[100].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[100].name	name	Fire II								火焰 II
+Skills.json	[101].description	description	Inflicts Fire-type damage on an enemy.								对一名敌人造成火属性伤害。
+Skills.json	[101].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[101].name	name	Fire III								火焰 III
+Skills.json	[103].description	description	Inflicts Fire-type damage on all enemies.								对全体敌人造成火属性伤害。
+Skills.json	[103].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[103].name	name	Flame I								烈焰 I
+Skills.json	[104].description	description	Inflicts Fire-type damage on all enemies.								对全体敌人造成火属性伤害。
+Skills.json	[104].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[104].name	name	Flame II								烈焰 II
+Skills.json	[105].description	description	Inflicts Fire-type damage on all enemies.								对全体敌人造成火属性伤害。
+Skills.json	[105].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[105].name	name	Flame III								烈焰 III
+Skills.json	[107].description	description	Inflicts Ice-type damage on an enemy.								对一名敌人造成冰属性伤害。
+Skills.json	[107].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[107].name	name	Ice I								冰霜 I
+Skills.json	[108].description	description	Inflicts Ice-type damage on an enemy.								对一名敌人造成冰属性伤害。
+Skills.json	[108].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[108].name	name	Ice II								冰霜 II
+Skills.json	[109].description	description	Inflicts Ice-type damage on an enemy.								对一名敌人造成冰属性伤害。
+Skills.json	[109].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[109].name	name	Ice III								冰霜 III
+Skills.json	[111].description	description	Inflicts Ice-type damage on all enemies.								对全体敌人造成冰属性伤害。
+Skills.json	[111].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[111].name	name	Blizzard I								暴风雪 I
+Skills.json	[112].description	description	Inflicts Ice-type damage on all enemies.								对全体敌人造成冰属性伤害。
+Skills.json	[112].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[112].name	name	Blizzard II								暴风雪 II
+Skills.json	[113].description	description	Inflicts Ice-type damage on all enemies.								对全体敌人造成冰属性伤害。
+Skills.json	[113].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[113].name	name	Blizzard III								暴风雪 III
+Skills.json	[115].description	description	Inflicts Thunder-type damage on an enemy.								对一名敌人造成雷属性伤害。
+Skills.json	[115].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[115].name	name	Thunder I								雷电 I
+Skills.json	[116].description	description	Inflicts Thunder-type damage on an enemy.								对一名敌人造成雷属性伤害。
+Skills.json	[116].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[116].name	name	Thunder II								雷电 II
+Skills.json	[117].description	description	Inflicts Thunder-type damage on an enemy.								对一名敌人造成雷属性伤害。
+Skills.json	[117].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[117].name	name	Thunder III								雷电 III
+Skills.json	[119].description	description	Inflicts Thunder-type damage on all enemies.								对全体敌人造成雷属性伤害。
+Skills.json	[119].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[119].name	name	Spark I								电光 I
+Skills.json	[120].description	description	Inflicts Thunder-type damage on all enemies.								对全体敌人造成雷属性伤害。
+Skills.json	[120].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[120].name	name	Spark II								电光 II
+Skills.json	[121].description	description	Inflicts Thunder-type damage on all enemies.								对全体敌人造成雷属性伤害。
+Skills.json	[121].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[121].name	name	Spark III								电光 III
+Skills.json	[123].description	description	Inflicts Water-type damage on an enemy.								对一名敌人造成水属性伤害。
+Skills.json	[123].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[123].name	name	Water I								水流 I
+Skills.json	[124].description	description	Inflicts Water-type damage on an enemy.								对一名敌人造成水属性伤害。
+Skills.json	[124].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[124].name	name	Water II								水流 II
+Skills.json	[126].description	description	Inflicts Water-type damage on all enemies.								对全体敌人造成水属性伤害。
+Skills.json	[126].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[126].name	name	Wave I								波涛 I
+Skills.json	[127].description	description	Inflicts Water-type damage on all enemies.								对全体敌人造成水属性伤害。
+Skills.json	[127].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[127].name	name	Wave II								波涛 II
+Skills.json	[129].description	description	Inflicts Earth-type damage on an enemy.								对一名敌人造成地属性伤害。
+Skills.json	[129].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[129].name	name	Stone I								岩石 I
+Skills.json	[130].description	description	Inflicts Earth-type damage on an enemy.								对一名敌人造成地属性伤害。
+Skills.json	[130].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[130].name	name	Stone II								岩石 II
+Skills.json	[132].description	description	Inflicts Earth-type damage on all enemies.								对全体敌人造成地属性伤害。
+Skills.json	[132].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[132].name	name	Quake I								地震 I
+Skills.json	[133].description	description	Inflicts Earth-type damage on all enemies.								对全体敌人造成地属性伤害。
+Skills.json	[133].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[133].name	name	Quake II								地震 II
+Skills.json	[135].description	description	Inflicts Wind-type damage on an enemy.								对一名敌人造成风属性伤害。
+Skills.json	[135].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[135].name	name	Wind I								风刃 I
+Skills.json	[136].description	description	Inflicts Wind-type damage on an enemy.								对一名敌人造成风属性伤害。
+Skills.json	[136].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[136].name	name	Wind II								风刃 II
+Skills.json	[138].description	description	Inflicts Wind-type damage on all enemies.								对全体敌人造成风属性伤害。
+Skills.json	[138].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[138].name	name	Tornado I								龙卷风 I
+Skills.json	[139].description	description	Inflicts Wind-type damage on all enemies.								对全体敌人造成风属性伤害。
+Skills.json	[139].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[139].name	name	Tornado II								龙卷风 II
+Skills.json	[141].description	description	Inflicts Light-type damage on an enemy.								对一名敌人造成光属性伤害。
+Skills.json	[141].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[141].name	name	Saint I								圣光 I
+Skills.json	[142].description	description	Inflicts Light-type damage on an enemy.								对一名敌人造成光属性伤害。
+Skills.json	[142].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[142].name	name	Saint II								圣光 II
+Skills.json	[144].description	description	Inflicts Light-type damage on all enemies.								对全体敌人造成光属性伤害。
+Skills.json	[144].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[144].name	name	Starlight I								星光 I
+Skills.json	[145].description	description	Inflicts Light-type damage on all enemies.								对全体敌人造成光属性伤害。
+Skills.json	[145].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[145].name	name	Starlight II								星光 II
+Skills.json	[147].description	description	Inflicts Darkness-type damage on an enemy.								对一名敌人造成暗属性伤害。
+Skills.json	[147].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[147].name	name	Shade I								暗影 I
+Skills.json	[148].description	description	Inflicts Darkness-type damage on an enemy.								对一名敌人造成暗属性伤害。
+Skills.json	[148].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[148].name	name	Shade II								暗影 II
+Skills.json	[150].description	description	Inflicts Darkness-type damage on all enemies.								对全体敌人造成暗属性伤害。
+Skills.json	[150].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[150].name	name	Darkness I								黑暗 I
+Skills.json	[151].description	description	Inflicts Darkness-type damage on all enemies.								对全体敌人造成暗属性伤害。
+Skills.json	[151].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[151].name	name	Darkness II								黑暗 II
+Skills.json	[153].description	description	Inflicts damage on an enemy regardless of Defense.								无视防御，对一名敌人造成伤害。
+Skills.json	[153].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[153].name	name	Burst I								爆裂 I
+Skills.json	[154].description	description	Inflicts damage on an enemy regardless of Defense.								无视防御，对一名敌人造成伤害。
+Skills.json	[154].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[154].name	name	Burst II								爆裂 II
+Skills.json	[156].description	description	Inflicts damage on all enemies regardless of Defense.								无视防御，对全体敌人造成伤害。
+Skills.json	[156].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[156].name	name	Nuke I								核爆 I
+Skills.json	[157].description	description	Inflicts damage on all enemies regardless of Defense.								无视防御，对全体敌人造成伤害。
+Skills.json	[157].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[157].name	name	Nuke II								核爆 II
+Skills.json	[171].name	name	-----Swordsman Skills								-----剑士技能
+Skills.json	[172].description	description	Performs a powerful attack on an enemy.								对一名敌人发动强力攻击。
+Skills.json	[172].message1	message1	%1 does %2!								%1使出了%2！
+Skills.json	[172].name	name	Strong Attack								强力攻击
+Skills.json	[173].description	description	Attacks all enemies.								攻击全体敌人。
+Skills.json	[173].message1	message1	%1 mows down the enemy!								%1横扫了敌人！
+Skills.json	[173].name	name	Slash								横扫
+Skills.json	[174].description	description	Performs an attack on an enemy twice.								对一名敌人发动两次攻击。
+Skills.json	[174].message1	message1	%1 dual attacks!								%1发动了二连击！
+Skills.json	[174].name	name	Dual Attack								二连击
+Skills.json	[175].description	description	"Rouses the user’s fighting spirit and increases
+Attack. Usable up to 2 times in a row."								"激发自身的斗志并提升
+攻击力。最多可连续使用2次。"
+Skills.json	[175].message1	message1	%1 uses %2!								%1使用了%2！
+Skills.json	[175].name	name	Willpower								斗志
+Skills.json	[176].description	description	Restores an ally’s HP.								恢复一名同伴的HP。
+Skills.json	[176].message1	message1	%1 performs %2!								%1施展了%2！
+Skills.json	[176].name	name	First Aid								急救
+Skills.json	[177].description	description	Performs a super powerful attack on an enemy.								对一名敌人发动超强力攻击。
+Skills.json	[177].message1	message1	%1 does %2!								%1使出了%2！
+Skills.json	[177].name	name	Maiden’s Stance								少女的架势
+Skills.json	[178].description	description	Performs a powerful attack on all enemies.								对全体敌人发动强力攻击。
+Skills.json	[178].message1	message1	%1 mows down the enemy!								%1横扫了敌人！
+Skills.json	[178].name	name	Spin Crash								回旋冲击
+Skills.json	[185].name	name	-----Priest & Sorcerer Skills								-----牧师与术士技能
+Skills.json	[186].description	description	"Increases all allies’ Defense and M.Defense.
+Usable up to 2 times in a row."								"提升全体同伴的防御力和魔法防御力。
+最多可连续使用2次。"
+Skills.json	[186].message1	message1	%1 offered a prayer!								%1献上了祈祷！
+Skills.json	[186].name	name	Magic Barrier								魔法屏障
+Skills.json	[187].description	description	Greatly increases the user’s M.Attack for 5 turns.								在5回合内大幅提升自身的魔法攻击力。
+Skills.json	[187].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[187].name	name	Spell Enhancement								法术强化
+Skills.json	[188].description	description	"Rouses all allies’ fighting spirit and increases
+Attack. Usable up to 2 times in a row."								"激发全体同伴的斗志并提升
+攻击力。最多可连续使用2次。"
+Skills.json	[188].message1	message1	%1 gave encouragement!								%1高声鼓舞同伴！
+Skills.json	[188].name	name	Yell								呐喊
+Skills.json	[189].description	description	Inflicts damage on all enemies regardless of Defense.								无视防御，对全体敌人造成伤害。
+Skills.json	[189].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[189].name	name	Meteor								陨石
+Skills.json	[190].description	description	Bestows Fire-type for 5 turns.								赋予火属性，持续5回合。
+Skills.json	[190].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[190].name	name	Fire Weapon								火焰武器
+Skills.json	[191].description	description	Bestows Ice-type for 5 turns.								赋予冰属性，持续5回合。
+Skills.json	[191].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[191].name	name	Ice Weapon								冰霜武器
+Skills.json	[192].description	description	Bestows Thunder-type for 5 turns.								赋予雷属性，持续5回合。
+Skills.json	[192].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[192].name	name	Thunder Weapon								雷电武器
+Skills.json	[193].description	description	Reflects M.Attack aimed at the user for 5 turns.								在5回合内反弹指向自身的魔法攻击。
+Skills.json	[193].message1	message1	%1 casts %2!								%1咏唱了%2！
+Skills.json	[193].name	name	Magic Mirror								魔法镜
+Skills.json	[195].name	name	-----Knight Skills								-----骑士技能
+Skills.json	[196].description	description	Automatically protects allies with low HP for 1 turn.								在1回合内自动保护HP较低的同伴。
+Skills.json	[196].message1	message1	%1 protects team.								%1挺身护住了同伴。
+Skills.json	[196].name	name	Protect								守护
+Skills.json	[197].description	description	"Performs an attack on an enemy faster than anyone
+else."								"先于所有人对一名敌人
+发动攻击。"
+Skills.json	[197].message1	message1	%1 does %2!								%1使出了%2！
+Skills.json	[197].name	name	Falcon Thrust								猎隼突刺
+Skills.json	[198].description	description	Performs an attack on an enemy twice.								对一名敌人发动两次攻击。
+Skills.json	[198].message1	message1	%1 does %2!								%1使出了%2！
+Skills.json	[198].name	name	Double Thrust								二连刺
+Skills.json	[199].description	description	Inflicts damage on all enemies regardless of Defense.								无视防御，对全体敌人造成伤害。
+Skills.json	[199].message1	message1	%1 does %2!								%1使出了%2！
+Skills.json	[199].name	name	Armor Piercer								破甲
+Skills.json	[200].description	description	"Rouses all allies’ fighting spirit and increases
+Attack. Usable up to 2 times in a row."								"激发全体同伴的斗志并提升
+攻击力。最多可连续使用2次。"
+Skills.json	[200].message1	message1	%1 made a battle cry!								%1发出了战吼！
+Skills.json	[200].name	name	Battle Cry								战吼
+Skills.json	[201].description	description	Attacks all enemies.								攻击全体敌人。
+Skills.json	[201].message1	message1	%1 does %2!								%1使出了%2！
+Skills.json	[201].name	name	Windmill								大风车
+Skills.json	[202].description	description	Slightly increases the user’s TP.								小幅提升自身的TP。
+Skills.json	[202].message1	message1	%1 cleared their mind!								%1凝神静气！
+Skills.json	[202].name	name	Clear Mind								凝神
+Skills.json	[203].description	description	Randomly performs 4 attacks on 4 enemies.								随机对敌人发动4次攻击。
+Skills.json	[203].message1	message1	%1 does %2!								%1使出了%2！
+Skills.json	[203].name	name	Wild Thrust								狂乱突刺
+Skills.json	[205].name	name	-----Bandit Skills								-----盗贼技能
+Skills.json	[206].description	description	Blinds an enemy.								使一名敌人失明。
+Skills.json	[206].message1	message1	%1 does %2!								%1使出了%2！
+Skills.json	[206].name	name	Eye Poke								戳眼
+Skills.json	[207].description	description	Increases the user’s Agility.								提升自身的敏捷。
+Skills.json	[207].message1	message1	%1 started %2!								%1开始了%2！
+Skills.json	[207].name	name	Warm-up								热身
+Skills.json	[208].description	description	Blinds all enemies.								使全体敌人失明。
+Skills.json	[208].message1	message1	%1 does %2!								%1使出了%2！
+Skills.json	[208].name	name	Flare								闪光
+Skills.json	[209].description	description	"Increases items and money gained from battle for
+a while."								"在一段时间内，提升战斗获得的
+物品与金钱。"
+Skills.json	[209].message1	message1	%1 is observing their surroundings carefully.								%1正在仔细观察周围的动静。
+Skills.json	[209].name	name	Watchful Eye								警戒之眼
+Skills.json	[210].description	description	Inflicts Wind-type damage on all enemies.								对全体敌人造成风属性伤害。
+Skills.json	[210].message1	message1	%1 does %2!								%1使出了%2！
+Skills.json	[210].name	name	Wind Call								唤风
+Skills.json	[211].description	description	Makes the user harder to target.								使自身更难成为攻击目标。
+Skills.json	[211].message1	message1	%1 hid.								%1躲藏了起来。
+Skills.json	[211].name	name	Hide								躲藏
+Skills.json	[215].name	name	-----Martial Artist Skills								-----武术家技能
+Skills.json	[216].description	description	Inflicts damage and causes all enemies to lose balance.								造成伤害，并使全体敌人失去平衡。
+Skills.json	[216].message1	message1	%1 does %2!								%1使出了%2！
+Skills.json	[216].name	name	Sweep								横扫
+Skills.json	[217].description	description	Cures the user from being weakened.								解除自身的能力弱化状态。
+Skills.json	[217].message1	message1	%1 uses %2!								%1使用了%2！
+Skills.json	[217].name	name	Qigong								气功
+Skills.json	[218].description	description	Inflicts huge damage on all enemies.								对全体敌人造成巨大伤害。
+Skills.json	[218].message1	message1	%1 does %2!								%1使出了%2！
+Skills.json	[218].name	name	Roundhouse Kick								回旋踢
+Skills.json	[219].description	description	Inflicts damage on an enemy regardless of Defense.								无视防御，对一名敌人造成伤害。
+Skills.json	[219].message1	message1	%1 does %2!								%1使出了%2！
+Skills.json	[219].name	name	Tiger Dance								虎舞
+Skills.json	[225].name	name	-----Hunter Skills								-----猎人技能
+Skills.json	[226].description	description	Decreases an enemy’s Attack and Defense.								降低一名敌人的攻击与防御。
+Skills.json	[226].message1	message1	%1 does %2!								%1使出了%2！
+Skills.json	[226].name	name	Point Shot								瞄准射击
+Skills.json	[227].description	description	"Shoots at the footing of all enemies and causes them
+to lose balance."								"射击全体敌人的脚下，使其
+失去平衡。"
+Skills.json	[227].message1	message1	%1 does %2!								%1使出了%2！
+Skills.json	[227].name	name	Stun Shot								眩晕射击
+Skills.json	[228].description	description	Inflicts damage on an enemy 5 times.								对一名敌人造成5次伤害。
+Skills.json	[228].message1	message1	%1 does %2!								%1使出了%2！
+Skills.json	[228].name	name	Team Shot								协同射击
+Skills.json	[229].description	description	Inflicts damage on all enemies 2 times.								对全体敌人造成2次伤害。
+Skills.json	[229].message1	message1	%1 does %2!								%1使出了%2！
+Skills.json	[229].name	name	Rain Shot								骤雨射击
+States.json	[1].message1	message1	%1 has fallen!								%1倒下了！
+States.json	[1].message2	message2	%1 is slain!								%1被打倒了！
+States.json	[1].message4	message4	%1 revives!								%1复活了！
+States.json	[1].name	name	Dead								无法战斗
+States.json	[2].name	name	Guard								防御
+States.json	[3].name	name	Immortal								不死
+States.json	[4].message1	message1	%1 is poisoned!								%1中毒了！
+States.json	[4].message2	message2	%1 is poisoned!								%1中毒了！
+States.json	[4].message4	message4	%1 is no longer poisoned!								%1的中毒状态解除了！
+States.json	[4].name	name	Poison								中毒
+States.json	[5].message1	message1	%1 is blinded!								%1失明了！
+States.json	[5].message2	message2	%1 is blinded!								%1失明了！
+States.json	[5].message4	message4	%1 is no longer blinded!								%1的失明状态解除了！
+States.json	[5].name	name	Blind								失明
+States.json	[6].message1	message1	%1 is silenced!								%1陷入了沉默！
+States.json	[6].message2	message2	%1 is silenced!								%1陷入了沉默！
+States.json	[6].message4	message4	%1 is no longer silenced!								%1的沉默状态解除了！
+States.json	[6].name	name	Silence								沉默
+States.json	[7].message1	message1	%1 is enraged!								%1陷入了狂怒！
+States.json	[7].message2	message2	%1 is enraged!								%1陷入了狂怒！
+States.json	[7].message4	message4	%1 is no longer enraged!								%1的狂怒状态解除了！
+States.json	[7].name	name	Rage								狂怒
+States.json	[8].message1	message1	%1 is confused!								%1混乱了！
+States.json	[8].message2	message2	%1 is confused!								%1混乱了！
+States.json	[8].message4	message4	%1 is no longer confused!								%1的混乱状态解除了！
+States.json	[8].name	name	Confusion								混乱
+States.json	[9].message1	message1	%1 is charmed!								%1受到了魅惑！
+States.json	[9].message2	message2	%1 is charmed!								%1受到了魅惑！
+States.json	[9].message4	message4	%1 is no longer charmed!								%1的魅惑状态解除了！
+States.json	[9].name	name	Charm								魅惑
+States.json	[10].message1	message1	%1 falls asleep!								%1睡着了！
+States.json	[10].message2	message2	%1 falls asleep!								%1睡着了！
+States.json	[10].message3	message3	%1 is sleeping.								%1正在睡觉。
+States.json	[10].message4	message4	%1 wakes up!								%1醒来了！
+States.json	[10].name	name	Sleep								睡眠
+States.json	[12].message1	message1	%1 is paralyzed and can’t move!								%1麻痹了，无法动弹！
+States.json	[12].message2	message2	%1 is paralyzed!								%1麻痹了！
+States.json	[12].message3	message3	%1 is paralyzed and can’t move!								%1麻痹了，无法动弹！
+States.json	[12].message4	message4	%1 is no longer paralyzed!								%1的麻痹状态解除了！
+States.json	[12].name	name	Paralysis								麻痹
+States.json	[13].message1	message1	%1 lost balance!								%1失去平衡了！
+States.json	[13].message2	message2	%1 lost balance!								%1失去平衡了！
+States.json	[13].message3	message3	%1 is still off-balance...								%1仍未恢复平衡……
+States.json	[13].message4	message4	%1 has regained balance!								%1恢复了平衡！
+States.json	[13].name	name	Stun								眩晕
+States.json	[15].name	name	HP Regeneration								HP再生
+States.json	[16].name	name	MP Regeneration								MP再生
+States.json	[17].name	name	TP Regeneration								TP再生
+States.json	[18].name	name	Magic Reflection								魔法反射
+States.json	[19].name	name	Protect								庇护
+States.json	[20].message1	message1	%1 became easier to hit!								%1更容易受击了！
+States.json	[20].name	name	Provoke								挑衅
+States.json	[21].message1	message1	%1 became harder to hit!								%1更难被击中了！
+States.json	[21].name	name	Hide								躲藏
+States.json	[22].name	name	Counter Attack								反击
+States.json	[23].name	name	Status Ailment Block								异常状态防御
+States.json	[24].name	name	Reduce MP Cost								MP消耗减少
+States.json	[25].message1	message1	%1 is now enveloped in an aura of fire.								%1周身燃起了烈焰气场。
+States.json	[25].message2	message2	%1 is now enveloped in an aura of fire.								%1周身燃起了烈焰气场。
+States.json	[25].name	name	Fire Force								火之力
+States.json	[26].message1	message1	%1 is now enveloped in an icy aura.								%1周身凝起了寒冰气场。
+States.json	[26].message2	message2	%1 is now enveloped in an icy aura.								%1周身凝起了寒冰气场。
+States.json	[26].name	name	Ice Force								冰之力
+States.json	[27].message1	message1	%1 is now enveloped in a thunderous aura.								%1周身缠绕着雷电气场。
+States.json	[27].message2	message2	%1 is now enveloped in a thunderous aura.								%1周身缠绕着雷电气场。
+States.json	[27].name	name	Thunder Force								雷之力
+States.json	[29].name	name	Half Encounters								遇敌率减半
+States.json	[30].name	name	Double Money/Items								金钱/物品翻倍
+System.json	currencyUnit	currencyUnit	G								G
+System.json	gameTitle	gameTitle	Mobile Murder Mystery								Mobile Murder Mystery
+Troops.json	[1].name	name	Goblin*2								哥布林*2
+Troops.json	[2].name	name	Gnome*2								侏儒*2
+Troops.json	[3].name	name	Crow*2								乌鸦*2
+Troops.json	[4].name	name	Treant								树人
+Troops.json	[5].name	name	Hi_monster								Hi_monster
+Weapons.json	[1].description	description	[Sword] A light and easy-to-wield short-bladed sword.								[剑] 轻巧易挥的短刃剑。
+Weapons.json	[1].name	name	Short Sword								短剑
+Weapons.json	[2].description	description	[Sword] A long battle sword boasting a sharp cut.								[剑] 剑刃锋利的战斗用长剑。
+Weapons.json	[2].name	name	Long Sword								长剑
+Weapons.json	[3].description	description	[Sword] A wide sword with a curved blade.								[剑] 刃身弯曲的宽刃剑。
+Weapons.json	[3].name	name	Falchion								弯刀
+Weapons.json	[4].description	description	[Sword] A long sword forged with mithril.								[剑] 以秘银锻造的长剑。
+Weapons.json	[4].name	name	Mithril Sword								秘银剑
+Weapons.json	[5].description	description	[Sword] A sword forged from the fangs of a dragon.								[剑] 以龙牙锻造的剑。
+Weapons.json	[5].name	name	Dragon Blade								龙刃
+Weapons.json	[7].description	description	[Staff] An inexpensive and widely-used staff.								[法杖] 价格低廉、广泛使用的法杖。
+Weapons.json	[7].name	name	Wooden Staff								木杖
+Weapons.json	[8].description	description	"[Staff] A wand that slightly increases its wielder’s
+magical powers."								"[法杖] 可小幅提升持有者
+魔力的魔杖。"
+Weapons.json	[8].name	name	Magic Wand								魔杖
+Weapons.json	[9].description	description	"[Staff] A silver wand that increases its wielder’s
+magical powers."								"[法杖] 可提升持有者魔力的
+银杖。"
+Weapons.json	[9].name	name	Force Wand								强力魔杖
+Weapons.json	[10].description	description	"[Staff] A mithril rod that increases its wielder’s
+magical powers."								"[法杖] 可提升持有者魔力的
+秘银杖。"
+Weapons.json	[10].name	name	Mithril Rod								秘银杖
+Weapons.json	[11].description	description	"[Staff] A dragon staff that increases its wielder’s
+magical powers."								"[法杖] 可提升持有者魔力的
+龙杖。"
+Weapons.json	[11].name	name	Dragon Staff								龙杖
+Weapons.json	[13].description	description	"[Flail] A flail with a stone head attached to its
+handle with a chain."								"[连枷] 石制锤头以链条系于
+柄端的连枷。"
+Weapons.json	[13].name	name	Stone Flail								石制连枷
+Weapons.json	[14].description	description	"[Flail] A flail with a bronze head attached to its
+handle with a chain."								"[连枷] 青铜锤头以链条系于
+柄端的连枷。"
+Weapons.json	[14].name	name	Bronze Flail								青铜连枷
+Weapons.json	[15].description	description	[Flail] A flail that has been strengthened with steel.								[连枷] 以钢铁加固的连枷。
+Weapons.json	[15].name	name	Morning Star								晨星锤
+Weapons.json	[16].description	description	[Flail] A flail that has been strengthened with mithril.								[连枷] 以秘银加固的连枷。
+Weapons.json	[16].name	name	Mithril Flail								秘银连枷
+Weapons.json	[17].description	description	[Flail] A flail that has been strengthened using fangs of a dragon.								[连枷] 嵌有龙牙加固的连枷。
+Weapons.json	[17].name	name	Dragon Flail								龙牙连枷
+Weapons.json	[19].description	description	[Axe] A small axe used for logging trees.								[斧] 用来伐木的小斧头。
+Weapons.json	[19].name	name	Hand Axe								手斧
+Weapons.json	[20].description	description	[Axe] A double-edged axe made for battle.								[斧] 为战斗而制的双刃斧。
+Weapons.json	[20].name	name	Battle Axe								战斧
+Weapons.json	[21].description	description	[Axe] A battle axe with a crescent-shaped blade.								[斧] 刃如新月的战斧。
+Weapons.json	[21].name	name	Bardiche								月刃斧
+Weapons.json	[22].description	description	[Axe] A battle axe forged with mithril.								[斧] 以秘银锻造的战斧。
+Weapons.json	[22].name	name	Mithril Axe								秘银斧
+Weapons.json	[23].description	description	[Axe] A battle axe forged from the fangs of a dragon.								[斧] 以龙牙锻造的战斧。
+Weapons.json	[23].name	name	Dragon Axe								龙牙斧
+Weapons.json	[25].description	description	[Spear] A short spear specialized for thrusting.								[枪] 专为突刺而制的短枪。
+Weapons.json	[25].name	name	Short Spear								短枪
+Weapons.json	[26].description	description	[Spear] A spear with the longest handle possible.								[枪] 枪柄极长的长枪。
+Weapons.json	[26].name	name	Long Spear								长枪
+Weapons.json	[27].description	description	[Spear] A spear with an axe-head at its tip.								[枪] 尖端装有斧刃的枪。
+Weapons.json	[27].name	name	Halberd								长戟
+Weapons.json	[28].description	description	[Spear] A spear forged with mithril.								[枪] 以秘银锻造的枪。
+Weapons.json	[28].name	name	Mithril Spear								秘银枪
+Weapons.json	[29].description	description	[Spear] A spear forged from the fangs of a dragon.								[枪] 以龙牙锻造的枪。
+Weapons.json	[29].name	name	Dragon Spear								龙牙枪
+Weapons.json	[31].description	description	"[Glove] A battle glove with spikes attached to its
+knuckles."								"[拳套] 指节处装有尖刺的
+战斗拳套。"
+Weapons.json	[31].name	name	Cestus								拳刺
+Weapons.json	[32].description	description	[Claw] A combat weapon with 4 short claws attached.								[爪] 装有4根短爪的格斗武器。
+Weapons.json	[32].name	name	Bagh Naka								虎爪
+Weapons.json	[33].description	description	[Claw] A combat weapon with iron talons attached.								[爪] 装有铁爪的格斗武器。
+Weapons.json	[33].name	name	Iron Claw								铁爪
+Weapons.json	[34].description	description	[Claw] A combat weapon with mithril talons attached.								[爪] 装有秘银利爪的格斗武器。
+Weapons.json	[34].name	name	Mithril Claw								秘银爪
+Weapons.json	[35].description	description	[Claw] A combat weapon with dragon talons attached.								[爪] 装有龙爪的格斗武器。
+Weapons.json	[35].name	name	Dragon Claw								龙爪
+Weapons.json	[37].description	description	[Bow] A short bow made for hunting.								[弓] 为狩猎而制的短弓。
+Weapons.json	[37].name	name	Short Bow								短弓
+Weapons.json	[38].description	description	[Bow] A long bow for battle with superior power.								[弓] 威力出众的战斗长弓。
+Weapons.json	[38].name	name	Long Bow								长弓
+Weapons.json	[39].description	description	"[Bow] A crossbow that shoots arrows with powerful
+springs."								"[弓] 以强劲弹簧发射箭矢的
+十字弩。"
+Weapons.json	[39].name	name	Crossbow								十字弩
+Weapons.json	[40].description	description	"[Bow] A crossbow that shoots mithril arrows with
+powerful springs."								"[弓] 以强劲弹簧发射秘银箭矢的
+十字弩。"
+Weapons.json	[40].name	name	Mithril Bow								秘银弩
+Weapons.json	[41].description	description	"[Bow] A long bow for battle made with dragon’s
+whiskers."								"[弓] 以龙须制成的
+战斗长弓。"
+Weapons.json	[41].name	name	Dragon Bow								龙须弓
+Weapons.json	[43].description	description	[Dagger] A knife used for day-to-day tasks.								[匕首] 日常使用的小刀。
+Weapons.json	[43].name	name	Knife								小刀
+Weapons.json	[44].description	description	[Dagger] A short blade used in close combat.								[匕首] 近身战斗用的短刃。
+Weapons.json	[44].name	name	Daggar								匕首
+Weapons.json	[45].description	description	[Dagger] A dagger with a thicker, sturdier blade.								[匕首] 刃身更厚、更结实的匕首。
+Weapons.json	[45].name	name	Machete								砍刀
+Weapons.json	[46].description	description	[Dagger] A dagger forged with mithril.								[匕首] 以秘银锻造的匕首。
+Weapons.json	[46].name	name	Mithril Daggar								秘银匕首
+Weapons.json	[47].description	description	[Dagger] A dagger forged from the fangs of a dragon.								[匕首] 以龙牙锻造的匕首。
+Weapons.json	[47].name	name	Dragon Daggar								龙牙匕首

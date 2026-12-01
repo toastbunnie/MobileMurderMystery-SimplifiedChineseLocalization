@@ -1,0 +1,29 @@
+Mobile Murder Mystery localization export & deployment status
+
+Source file: data/Languages.tsv
+Rows: 1955
+Unique keys: 1955
+Translated Chinese(Simplified) rows: 1955
+Untranslated Chinese rows: 0
+Database text rows translated & written back: 829
+Map001 missing \tl{...} tags fixed: 15
+JSON text candidates: 10228
+JSON candidates matched to Languages.tsv: 7458
+
+Plugin localization settings (js/plugins.js -> VisuMZ_1_MessageCore):
+- LangFiletype:str = tsv
+- TsvFilename:str = Languages.tsv
+- Languages:arraystr = ["English","Spanish","French","Tamil","Chinese(Simplified)"]
+- Chinese(Simplified):str = 简体中文
+- DefaultLocale:str = Chinese(Simplified)
+
+Reference text counts
+- Key: 1955
+- English: 1955
+- Spanish: 1955
+- Hungarian: 1824
+- French: 1955
+- Russian: 8
+- Italian: 5
+- Tamil: 1955
+- Chinese(Simplified): 1955
