@@ -4,9 +4,9 @@
 
 ## 下载
 
-当前版本：机翻测试版（AI 机器翻译，未经人工校对）。
+当前版本：定稿版。译文已逐行重译并经多轮人工校对（对话与叙述以引号区分），不再是早期的机翻稿；定稿版补丁包待发布。
 
-- [下载补丁包 v0.1（机翻测试版）](https://github.com/toastbunnie/MobileMurderMystery-SimplifiedChineseLocalization/releases/download/v0.1/Mobile_Murder_Mystery_zh-CN_Patch.zip)
+- [下载补丁包 v0.1（早期机翻测试版）](https://github.com/toastbunnie/MobileMurderMystery-SimplifiedChineseLocalization/releases/download/v0.1/Mobile_Murder_Mystery_zh-CN_Patch.zip)
 - [全部版本](https://github.com/toastbunnie/MobileMurderMystery-SimplifiedChineseLocalization/releases)
 
 ## 游戏与补丁
@@ -31,7 +31,7 @@
 
 就地安装：装进玩家自己 Steam 库里的游戏本体，不复制游戏。
 
-- `install.js` —— 安装/卸载脚本（Node，无第三方依赖）。替换 14 个文件前逐个核对 SHA-256；原版备份到游戏目录的 `zh-CN-backup/`，卸载时还原。
+- `install.js` —— 安装/卸载脚本（Node，无第三方依赖）。替换 14 个文件前逐个核对 SHA-256（文本文件忽略 LF/CRLF 行尾差异）；原版备份到游戏目录的 `zh-CN-backup/`，卸载时还原。
 - `安装汉化.bat` / `卸载汉化.bat` —— 玩家双击入口。
 - `使用说明.txt` —— 玩家向说明。
 - `files/` —— 写入游戏的文件：
