@@ -1,10 +1,11 @@
-# Keep repository contents stable for SHA-256 checks across Windows checkouts.
-# Text files included in the patch use LF regardless of core.autocrlf settings.
+# The hash manifest was generated from the Windows game files, which use CRLF.
+# Keep hash-checked text files in CRLF on checkout so their raw SHA-256 values match.
 * -text
-*.js text eol=lf
-*.json text eol=lf
-*.tsv text eol=lf
-*.txt text eol=lf
-*.md text eol=lf
+*.js text eol=crlf
+*.json text eol=crlf
+*.tsv text eol=crlf
+*.txt text eol=crlf
 *.bat text eol=crlf
+# Documentation and this attributes file are not part of the patch hash manifest.
+*.md text eol=lf
 .gitattributes text eol=lf
