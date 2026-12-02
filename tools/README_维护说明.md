@@ -34,7 +34,7 @@
 
 ## 打包发布
 
-运行 `node tools/build-release.js [版本号]`（如 `node tools/build-release.js v0.2`）。脚本会先核对 `patch/files/` 与 `install.js` 校验表、以及 `backup_original/` 的原版哈希，全部对得上才把 `patch/` 的内容打成 zip 放到 `dist/`；有一处对不上就停下并指出哪一行，先修校验表再打包。
+运行 `node tools/build-release.js [版本号]`（如 `node tools/build-release.js v1.0`）。脚本会先核对 `patch/files/` 与 `install.js` 校验表、以及 `backup_original/` 的原版哈希，全部对得上才把 `patch/` 的内容打成 zip 放到 `dist/`；有一处对不上就停下并指出哪一行，先修校验表再打包。
 
 ## 发布检查清单
 
