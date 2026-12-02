@@ -30,6 +30,10 @@
 3. 重新生成 `patch/files/` 成品与 `install.js` 校验表，更新根目录 README 里的适用 Build 号。
 4. 在新版原版游戏上完整走一遍安装/卸载自测再发布。
 
+## 打包发布
+
+运行 `node tools/build-release.js [版本号]`（如 `node tools/build-release.js v0.2`）。脚本会先核对 `patch/files/` 与 `install.js` 校验表、以及 `backup_original/` 的原版哈希，全部对得上才把 `patch/` 的内容打成 zip 放到 `dist/`；有一处对不上就停下并指出哪一行，先修校验表再打包。
+
 ## 发布检查清单
 
 - [ ] `patch/files/` 与 `install.js` 校验表一致（哈希全部对得上）
