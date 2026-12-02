@@ -55,7 +55,15 @@ const ADD_FILES = [
 
 const report = [];
 function log(line) { console.log(line); report.push(line); }
-function sha256(file) { return crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex'); }
+function sha256(file) {
+  let data = fs.readFileSync(file);
+  // Steam's Windows install may use CRLF while the manifest is generated from LF.
+  // Normalize only UTF-8 text files; font binaries must remain byte-for-byte hashed.
+  if (/\.(?:json|tsv|js|txt)$/i.test(file)) {
+    data = Buffer.from(data.toString('utf8').replace(/\r\n/g, '\n'), 'utf8');
+  }
+  return crypto.createHash('sha256').update(data).digest('hex');
+}
 function isGameDir(dir) {
   try { return fs.existsSync(path.join(dir, 'data', 'Languages.tsv')) && fs.existsSync(path.join(dir, 'js', 'plugins.js')); }
   catch { return false; }
@@ -76,7 +84,7 @@ function findGameDir(argDir) {
         const vdf = path.join(steam, 'steamapps', 'libraryfolders.vdf');
         if (fs.existsSync(vdf)) {
           const text = fs.readFileSync(vdf, 'utf8');
-          for (const pm of text.matchAll(/"path"\s+"([^"]+)"/g)) libraries.push(pm[1].replace(/\\\\/g, '\\'));
+          for (const pm of text.matchAll(/"path"\s+"([^\"]+)"/g)) libraries.push(pm[1].replace(/\\\\/g, '\\'));
         }
         for (const lib of libraries) candidates.push(path.join(lib, 'steamapps', 'common', GAME_FOLDER_NAME));
       }
@@ -203,7 +211,7 @@ function main() {
   log('Mobile Murder Mystery 简体中文补丁' + (mode === 'install' ? '安装' : '卸载') + '（适用于 ' + BUILD_ID + '）');
   const gameDir = findGameDir(dirArg ? path.resolve(dirArg) : null);
   if (!gameDir) {
-    log('没有自动找到游戏目录。请把 Steam 里「管理 → 浏览本地文件」打开的游戏文件夹，拖到「' + (mode === 'install' ? '安装' : '卸载') + '汉化.bat」上再试。');
+    log('没有自动找到游戏目录。请把 Steam 里「管理 → 浏览本地文件」打开的游戏文件夹，拖到「' + (mode === 'install' ? '安装' : '卸载') + '汉化.bat」上。');
     process.exitCode = 1;
   } else {
     log('游戏目录：' + gameDir);
