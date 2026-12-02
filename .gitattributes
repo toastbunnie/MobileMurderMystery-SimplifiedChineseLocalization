@@ -1,11 +1,9 @@
-# The hash manifest was generated from the Windows game files, which use CRLF.
-# Keep hash-checked text files in CRLF on checkout so their raw SHA-256 values match.
-* -text
-*.js text eol=crlf
-*.json text eol=crlf
-*.tsv text eol=crlf
-*.txt text eol=crlf
-*.bat text eol=crlf
-# Documentation and this attributes file are not part of the patch hash manifest.
+# Hashes in patch/install.js are calculated from LF-normalized text files.
+# Force LF in the working tree as well, including on Windows with core.autocrlf=true.
+*.js text eol=lf
+*.json text eol=lf
+*.tsv text eol=lf
+*.txt text eol=lf
+*.bat text eol=lf
 *.md text eol=lf
 .gitattributes text eol=lf
