@@ -1,4 +1,10 @@
-# 仓库内所有文件按字节原样检出，禁止 Git 做换行符转换。
-# install.js 的 SHA-256 校验表要求文件字节与仓库存储完全一致；
-# Windows 上 core.autocrlf=true 会把 LF 改成 CRLF，导致全部哈希对不上。
+# Keep repository contents stable for SHA-256 checks across Windows checkouts.
+# Text files included in the patch use LF regardless of core.autocrlf settings.
 * -text
+*.js text eol=lf
+*.json text eol=lf
+*.tsv text eol=lf
+*.txt text eol=lf
+*.md text eol=lf
+*.bat text eol=crlf
+.gitattributes text eol=lf
