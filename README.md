@@ -1,6 +1,6 @@
 # Mobile Murder Mystery 简体中文汉化
 
-《Mobile Murder Mystery》（Arlen Szabo 作）的简体中文汉化补丁，源码仓库。游戏是 Steam 免费视觉小说，原版无中文。
+Steam免费视觉小说《Mobile Murder Mystery》（Arlen Szabo 作）的简体中文汉化补丁制作源码仓库。
 
 ## 下载
 
@@ -16,7 +16,7 @@
 - 就地安装：装进玩家自己 Steam 库里的游戏本体；安装前自动备份原版到游戏目录的 `zh-CN-backup/`，卸载时还原；补丁包不含游戏本体文件
 - 安装器校验：替换文件前逐个核对 SHA-256（文本文件忽略 LF/CRLF 行尾差异），版本对不上会停止安装
 - 安装方法见补丁包内的 `使用说明.txt`
-- 汉化：Toastbunnie。代码部分使用Codex与agy辅助构建，非官方同人汉化，免费发布；游戏版权归原作者。
+- 汉化：Toastbunnie。代码部分使用Codex与agy辅助构建，非官方同人汉化，免费发布；游戏版权归原作者
 
 ## 仓库结构
 
@@ -36,4 +36,4 @@
 
 ## 打包发布
 
-`node tools/build-release.js v1.1`：核对校验表与原版备份哈希无误后，把 `patch/` 打成 zip 放到 `dist/`。
+运行`node tools/build-release.js v1.1`指令，在 `dist/`查看打包出的汉化包
