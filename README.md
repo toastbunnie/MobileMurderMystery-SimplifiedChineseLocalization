@@ -1,6 +1,8 @@
-# Mobile Murder Mystery 简体中文汉化 · 源码仓库
+# Mobile Murder Mystery 简体中文汉化
 
-这是《Mobile Murder Mystery》简体中文汉化补丁的全部源码。玩家补丁包的使用说明在 `patch/使用说明.txt`，与本文件分开。
+《Mobile Murder Mystery》（Arlen Szabo 作）的简体中文汉化补丁，源码仓库。游戏是 Steam 免费视觉小说（RPG Maker MZ + VisuMZ MessageCore 本地化），原版无中文。
+
+玩家向的安装说明在补丁包内的 `使用说明.txt`。
 
 ## 下载
 
@@ -9,12 +11,13 @@
 - [下载补丁包 v1.1（正式版）](https://github.com/toastbunnie/MobileMurderMystery-SimplifiedChineseLocalization/releases/download/v1.1/MobileMurderMystery-SimplifiedChinese-Patch-v1.1.zip)
 - [全部版本](https://github.com/toastbunnie/MobileMurderMystery-SimplifiedChineseLocalization/releases)
 
-## 游戏与补丁
+## 补丁说明
 
-- 原作：Mobile Murder Mystery（Arlen Szabo），Steam 免费视觉小说，RPG Maker MZ + VisuMZ MessageCore 本地化，原版无中文。
-- 适用版本：Steam Build **24601719**。安装器逐个核对文件校验值，版本对不上会停止安装。
-- 汉化范围：语言表 1,955 个键 + 数据库文本 973 条，含字体配对系统。
-- 汉化：Toastbunnie。代码部分使用Codex与agy辅助构建，非官方同人汉化，免费发布；游戏版权归原作者。
+- 适用版本：Steam Build **24601719**（Windows）。
+- 汉化范围：语言表 1,955 个键 + 数据库文本 973 条。
+- 就地安装：装进玩家自己 Steam 库里的游戏本体，不复制游戏。安装器替换文件前逐个核对 SHA-256（文本文件忽略 LF/CRLF 行尾差异），版本对不上会停止安装；原版文件备份在游戏目录的 `zh-CN-backup/`，卸载时还原。
+- 字体：原版的每个字体选项都配了对应的中文字体，在「设置 → 通用 → 文本字体」切换。
+- 汉化：Toastbunnie。非官方同人汉化，免费发布；游戏版权归原作者。
 
 ## 仓库结构
 
@@ -22,23 +25,22 @@
 | --- | --- |
 | `patch/` | 玩家补丁包源文件，整个文件夹打包即发布包 |
 | `working/` | 翻译工作稿（语言表、数据库文本） |
-| `tools/` | 维护工具与原版文件备份，流程见 `tools/README_维护说明.md` |
-| `archive/reference/` | 原始英文语言表、未译稿、JSON 文本审计表等参考材料 |
+| `tools/` | 维护工具、打包脚本与原版文件备份，流程见 `tools/README_维护说明.md` |
+| `archive/reference/` | 原始英文语言表等参考材料 |
 
+## 补丁包内容（patch/）
 
-## 补丁包（patch/）
-
-- `install.js` —— 安装/卸载脚本（Node，无第三方依赖）。替换 14 个文件前逐个核对 SHA-256（文本文件忽略 LF/CRLF 行尾差异）；原版备份到游戏目录的 `zh-CN-backup/`，卸载时还原。
+- `install.js` —— 安装/卸载脚本（Node，无第三方依赖）：替换 14 个文件，新增 17 个文件。
 - `安装汉化.bat` / `卸载汉化.bat` —— 玩家双击入口。
 - `使用说明.txt` —— 玩家向说明。
 - `files/` —— 写入游戏的文件：
-  - `data/` 13 个汉化数据文件 + `Languages.tsv`；
+  - `data/` —— 13 个汉化数据文件 + `Languages.tsv`；
   - `js/plugins.js` —— 默认语言设为简体中文，并注册字体插件；
-  - `js/plugins/MMM_ZhCNFonts.js` —— 字体配对插件：「设置 → 通用 → 文本字体」的每个原版选项配一款中文字体；
-  - `fonts/zh-CN/` —— 六款中文字体及许可证（融合像素 12px、思源黑体、思源宋体、霞鹜文楷、得意黑、站酷庆科黄油体），新增文件，卸载时删除。
+  - `js/plugins/MMM_ZhCNFonts.js` —— 字体配对插件；
+  - `fonts/zh-CN/` —— 六款中文字体及许可证（融合像素 12px、思源黑体、思源宋体、霞鹜文楷、得意黑、站酷庆科黄油体）。
 
 补丁包不含任何游戏本体文件。
 
 ## 打包发布
 
-`patch/` 整体压缩成 zip 即发布包。发布前在干净原版上走一遍：安装 → 启动确认中文与字体切换 → 重复安装 → 卸载确认还原。
+运行 `node tools/build-release.js v1.1`：先核对 `patch/files/` 与 `install.js` 校验表、以及原版备份的哈希，全部对得上才把 `patch/` 打成 zip 放到 `dist/`。
