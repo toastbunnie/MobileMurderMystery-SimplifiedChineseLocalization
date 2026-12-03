@@ -4,9 +4,9 @@
 
 ## 下载
 
-当前版本：1.0 正式版。译文已经过逐行校对，对话与叙述以引号区分。
+当前版本：1.1 正式版。译文已经过逐行校对，对话与叙述以引号区分。
 
-- [下载补丁包 v1.0（正式版）](https://github.com/toastbunnie/MobileMurderMystery-SimplifiedChineseLocalization/releases/download/v1.0/MobileMurderMystery-SimplifiedChinese-Patch-v1.0.zip)
+- [下载补丁包 v1.1（正式版）](https://github.com/toastbunnie/MobileMurderMystery-SimplifiedChineseLocalization/releases/latest)
 - [全部版本](https://github.com/toastbunnie/MobileMurderMystery-SimplifiedChineseLocalization/releases)
 
 ## 游戏与补丁

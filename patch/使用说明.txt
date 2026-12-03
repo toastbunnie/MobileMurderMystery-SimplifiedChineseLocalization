@@ -1,7 +1,7 @@
 Mobile Murder Mystery 简体中文补丁
 翻译与补丁制作：Toastbunnie（兔司）
 适用于 Steam Build 24601719（Windows）
-本补丁为 1.0 正式版，译文已经过逐行校对。
+本补丁为 1.1 正式版，译文已经过逐行校对。
 
 
 这是一个补丁，不是完整的游戏。它会把汉化装进你自己 Steam 库里
