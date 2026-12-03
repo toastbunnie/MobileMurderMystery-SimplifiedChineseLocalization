@@ -14,7 +14,7 @@
 - 原作：Mobile Murder Mystery（Arlen Szabo），Steam 免费视觉小说，RPG Maker MZ + VisuMZ MessageCore 本地化，原版无中文。
 - 适用版本：Steam Build **24601719**。安装器逐个核对文件校验值，版本对不上会停止安装。
 - 汉化范围：语言表 1,955 个键 + 数据库文本 973 条，含字体配对系统。
-- 汉化：Toastbunnie。非官方同人汉化，免费发布；游戏版权归原作者。
+- 汉化：Toastbunnie。代码部分使用Codex与agy辅助构建，非官方同人汉化，免费发布；游戏版权归原作者。
 
 ## 仓库结构
 
@@ -25,11 +25,8 @@
 | `tools/` | 维护工具与原版文件备份，流程见 `tools/README_维护说明.md` |
 | `archive/reference/` | 原始英文语言表、未译稿、JSON 文本审计表等参考材料 |
 
-外置启动器版和 C# 安装器版已废弃删除，提交历史里可找回。
 
 ## 补丁包（patch/）
-
-就地安装：装进玩家自己 Steam 库里的游戏本体，不复制游戏。
 
 - `install.js` —— 安装/卸载脚本（Node，无第三方依赖）。替换 14 个文件前逐个核对 SHA-256（文本文件忽略 LF/CRLF 行尾差异）；原版备份到游戏目录的 `zh-CN-backup/`，卸载时还原。
 - `安装汉化.bat` / `卸载汉化.bat` —— 玩家双击入口。
